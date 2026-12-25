@@ -1,0 +1,835 @@
+{
+  "schema_version": 1,
+  "description": "Two live examples produced by AnchorMolPredictor: a normal record and a ZERO_FALLBACK_DEGRADED record. calibrated is always false; q/q_bands/atc_band are null in the degraded record.",
+  "examples": {
+    "normal": {
+      "model_version": "carry10_fulldev",
+      "framework": "AnchorMol",
+      "asset_version": "e18ddf6d60f015cac78f48dd857c5c0f2d484576022e9f9c44f4e1d86b6767c7",
+      "canonical_smiles": "CC(C)(N)Cc1ccc(Cl)cc1",
+      "inchikey": "ZCKAMNXUHHNZLN-UHFFFAOYSA-N",
+      "pubchem_fp881_status": "explicit",
+      "predictions": {
+        "atc": [
+          {
+            "label_id": "A08A",
+            "label_name": "ANTIOBESITY PREPARATIONS, EXCL. DIET PRODUCTS",
+            "rank": 1,
+            "logit": 7.792916,
+            "sigmoid_score": 0.999588,
+            "calibrated": false
+          },
+          {
+            "label_id": "R05D",
+            "label_name": "COUGH SUPPRESSANTS, EXCL. COMBINATIONS WITH EXPECTORANTS",
+            "rank": 2,
+            "logit": -0.371148,
+            "sigmoid_score": 0.408264,
+            "calibrated": false
+          },
+          {
+            "label_id": "C01C",
+            "label_name": "CARDIAC STIMULANTS EXCL. CARDIAC GLYCOSIDES",
+            "rank": 3,
+            "logit": -1.183191,
+            "sigmoid_score": 0.234479,
+            "calibrated": false
+          },
+          {
+            "label_id": "N06A",
+            "label_name": "ANTIDEPRESSANTS",
+            "rank": 4,
+            "logit": -1.777092,
+            "sigmoid_score": 0.144663,
+            "calibrated": false
+          },
+          {
+            "label_id": "D01A",
+            "label_name": "ANTIFUNGALS FOR TOPICAL USE",
+            "rank": 5,
+            "logit": -1.832599,
+            "sigmoid_score": 0.137929,
+            "calibrated": false
+          }
+        ],
+        "adr": [
+          {
+            "label_id": "C0018681",
+            "label_name": "Headache",
+            "rank": 1,
+            "logit": 1.56218,
+            "sigmoid_score": 0.826666,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0027497",
+            "label_name": "Nausea",
+            "rank": 2,
+            "logit": 1.27019,
+            "sigmoid_score": 0.780775,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0012833",
+            "label_name": "Dizziness",
+            "rank": 3,
+            "logit": 0.857565,
+            "sigmoid_score": 0.702152,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0011991",
+            "label_name": "Diarrhoea",
+            "rank": 4,
+            "logit": 0.667354,
+            "sigmoid_score": 0.66091,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0004093",
+            "label_name": "Asthenia",
+            "rank": 5,
+            "logit": 0.586042,
+            "sigmoid_score": 0.642456,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0042963",
+            "label_name": "Vomiting",
+            "rank": 6,
+            "logit": 0.214631,
+            "sigmoid_score": 0.553453,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0687713",
+            "label_name": "Gastrointestinal pain",
+            "rank": 7,
+            "logit": 0.150792,
+            "sigmoid_score": 0.537627,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0000737",
+            "label_name": "Abdominal pain",
+            "rank": 8,
+            "logit": 0.136569,
+            "sigmoid_score": 0.534089,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0015672",
+            "label_name": "Fatigue",
+            "rank": 9,
+            "logit": 0.087527,
+            "sigmoid_score": 0.521868,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0009806",
+            "label_name": "Constipation",
+            "rank": 10,
+            "logit": -0.072191,
+            "sigmoid_score": 0.48196,
+            "calibrated": false
+          }
+        ],
+        "indication": [
+          {
+            "label_id": "D009765",
+            "label_name": "Obesity",
+            "rank": 1,
+            "logit": 7.897194,
+            "sigmoid_score": 0.999628,
+            "calibrated": false
+          },
+          {
+            "label_id": "D003865",
+            "label_name": "Major Depressive Disorder",
+            "rank": 2,
+            "logit": 0.801362,
+            "sigmoid_score": 0.690266,
+            "calibrated": false
+          },
+          {
+            "label_id": "D003371",
+            "label_name": "Cough",
+            "rank": 3,
+            "logit": 0.318196,
+            "sigmoid_score": 0.578884,
+            "calibrated": false
+          },
+          {
+            "label_id": "D003920",
+            "label_name": "Diabetes Mellitus",
+            "rank": 4,
+            "logit": -0.36436,
+            "sigmoid_score": 0.409905,
+            "calibrated": false
+          },
+          {
+            "label_id": "D002318",
+            "label_name": "Cardiovascular Diseases",
+            "rank": 5,
+            "logit": -0.445553,
+            "sigmoid_score": 0.390419,
+            "calibrated": false
+          },
+          {
+            "label_id": "D003866",
+            "label_name": "Depressive Disorder",
+            "rank": 6,
+            "logit": -0.904648,
+            "sigmoid_score": 0.288096,
+            "calibrated": false
+          },
+          {
+            "label_id": "D009771",
+            "label_name": "Obsessive-Compulsive Disorder",
+            "rank": 7,
+            "logit": -0.928384,
+            "sigmoid_score": 0.283253,
+            "calibrated": false
+          },
+          {
+            "label_id": "D001008",
+            "label_name": "Anxiety Disorders",
+            "rank": 8,
+            "logit": -1.317904,
+            "sigmoid_score": 0.211167,
+            "calibrated": false
+          },
+          {
+            "label_id": "D019966",
+            "label_name": "Substance-Related Disorders",
+            "rank": 9,
+            "logit": -1.499053,
+            "sigmoid_score": 0.182567,
+            "calibrated": false
+          },
+          {
+            "label_id": "D019964",
+            "label_name": "Mood Disorders",
+            "rank": 10,
+            "logit": -1.746126,
+            "sigmoid_score": 0.148536,
+            "calibrated": false
+          }
+        ],
+        "mechanism": [
+          {
+            "label_id": "P31645",
+            "label_name": "Sodium-dependent serotonin transporter",
+            "rank": 1,
+            "logit": 7.468323,
+            "sigmoid_score": 0.999429,
+            "calibrated": false
+          },
+          {
+            "label_id": "P23975",
+            "label_name": "Sodium-dependent noradrenaline transporter",
+            "rank": 2,
+            "logit": 3.474778,
+            "sigmoid_score": 0.969962,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q15392",
+            "label_name": "Delta(24)-sterol reductase",
+            "rank": 3,
+            "logit": -2.331575,
+            "sigmoid_score": 0.088541,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q05940",
+            "label_name": "Synaptic vesicular amine transporter",
+            "rank": 4,
+            "logit": -2.456031,
+            "sigmoid_score": 0.078999,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q01959",
+            "label_name": "Sodium-dependent dopamine transporter",
+            "rank": 5,
+            "logit": -2.544947,
+            "sigmoid_score": 0.072767,
+            "calibrated": false
+          },
+          {
+            "label_id": "P21554",
+            "label_name": "Cannabinoid receptor 1",
+            "rank": 6,
+            "logit": -2.586236,
+            "sigmoid_score": 0.07003,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q07869",
+            "label_name": "Peroxisome proliferator-activated receptor alpha",
+            "rank": 7,
+            "logit": -3.182418,
+            "sigmoid_score": 0.039833,
+            "calibrated": false
+          },
+          {
+            "label_id": "P05108",
+            "label_name": "Cholesterol side-chain cleavage enzyme, mitochondrial",
+            "rank": 8,
+            "logit": -3.208959,
+            "sigmoid_score": 0.03883,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q99720",
+            "label_name": "Sigma non-opioid intracellular receptor 1",
+            "rank": 9,
+            "logit": -3.242432,
+            "sigmoid_score": 0.0376,
+            "calibrated": false
+          },
+          {
+            "label_id": "P28335",
+            "label_name": "5-hydroxytryptamine receptor 2C",
+            "rank": 10,
+            "logit": -3.324798,
+            "sigmoid_score": 0.03473,
+            "calibrated": false
+          }
+        ],
+        "activity": [
+          {
+            "label_id": "P23975",
+            "label_name": "Sodium-dependent noradrenaline transporter",
+            "rank": 1,
+            "logit": 4.912236,
+            "sigmoid_score": 0.992698,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q96RJ0",
+            "label_name": "Trace amine-associated receptor 1",
+            "rank": 2,
+            "logit": 2.80267,
+            "sigmoid_score": 0.94282,
+            "calibrated": false
+          },
+          {
+            "label_id": "P31645",
+            "label_name": "Sodium-dependent serotonin transporter",
+            "rank": 3,
+            "logit": 2.702568,
+            "sigmoid_score": 0.937178,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q01959",
+            "label_name": "Sodium-dependent dopamine transporter",
+            "rank": 4,
+            "logit": 2.272998,
+            "sigmoid_score": 0.906616,
+            "calibrated": false
+          },
+          {
+            "label_id": "P21397",
+            "label_name": "Amine oxidase [flavin-containing] A",
+            "rank": 5,
+            "logit": -0.001132,
+            "sigmoid_score": 0.499717,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q07869",
+            "label_name": "Peroxisome proliferator-activated receptor alpha",
+            "rank": 6,
+            "logit": -0.62988,
+            "sigmoid_score": 0.347538,
+            "calibrated": false
+          },
+          {
+            "label_id": "P28223",
+            "label_name": "5-hydroxytryptamine receptor 2A",
+            "rank": 7,
+            "logit": -0.67301,
+            "sigmoid_score": 0.337823,
+            "calibrated": false
+          },
+          {
+            "label_id": "P50406",
+            "label_name": "5-hydroxytryptamine receptor 6",
+            "rank": 8,
+            "logit": -0.746442,
+            "sigmoid_score": 0.321597,
+            "calibrated": false
+          },
+          {
+            "label_id": "P11511",
+            "label_name": "Aromatase",
+            "rank": 9,
+            "logit": -1.180749,
+            "sigmoid_score": 0.234918,
+            "calibrated": false
+          },
+          {
+            "label_id": "P35462",
+            "label_name": "D(3) dopamine receptor",
+            "rank": 10,
+            "logit": -1.446014,
+            "sigmoid_score": 0.190616,
+            "calibrated": false
+          }
+        ]
+      },
+      "q": 0.5470743485962193,
+      "q_bands": {
+        "atc": "green",
+        "adr": "red",
+        "indication": "green",
+        "mechanism": "green",
+        "activity": "yellow"
+      },
+      "atc_band": "green",
+      "channel_qc": {
+        "atc": {
+          "q": 0.5470743485962193,
+          "band": "green",
+          "unavailable_reason": null
+        },
+        "adr": {
+          "q": 0.3604959675232438,
+          "band": "red",
+          "unavailable_reason": null
+        },
+        "indication": {
+          "q": 0.5470743485962193,
+          "band": "green",
+          "unavailable_reason": null
+        },
+        "mechanism": {
+          "q": 0.6286357879859409,
+          "band": "green",
+          "unavailable_reason": null
+        },
+        "activity": {
+          "q": 0.4377223427132727,
+          "band": "yellow",
+          "unavailable_reason": null
+        }
+      },
+      "q_definition": "q = top-5 mean of the 4-block equal-weight average MKPA Tanimoto to dev positive references (per query-reference pair averaged over blocks, then top-5 over references); thresholds are cluster/fold-excluded dev calibration",
+      "oof_calibration": false
+    },
+    "zero_fallback_degraded": {
+      "model_version": "carry10_fulldev",
+      "framework": "AnchorMol",
+      "asset_version": "e18ddf6d60f015cac78f48dd857c5c0f2d484576022e9f9c44f4e1d86b6767c7",
+      "canonical_smiles": "CCO",
+      "inchikey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+      "pubchem_fp881_status": "ZERO_FALLBACK_DEGRADED",
+      "predictions": {
+        "atc": [
+          {
+            "label_id": "S01X",
+            "label_name": "OTHER OPHTHALMOLOGICALS",
+            "rank": 1,
+            "logit": 1.961909,
+            "sigmoid_score": 0.876739,
+            "calibrated": false
+          },
+          {
+            "label_id": "V04C",
+            "label_name": "OTHER DIAGNOSTIC AGENTS",
+            "rank": 2,
+            "logit": 1.258408,
+            "sigmoid_score": 0.778752,
+            "calibrated": false
+          },
+          {
+            "label_id": "R05C",
+            "label_name": "EXPECTORANTS, EXCL. COMBINATIONS WITH COUGH SUPPRESSANTS",
+            "rank": 3,
+            "logit": 1.097286,
+            "sigmoid_score": 0.749751,
+            "calibrated": false
+          },
+          {
+            "label_id": "V03A",
+            "label_name": "ALL OTHER THERAPEUTIC PRODUCTS",
+            "rank": 4,
+            "logit": 0.913299,
+            "sigmoid_score": 0.713675,
+            "calibrated": false
+          },
+          {
+            "label_id": "B05X",
+            "label_name": "I.V. SOLUTION ADDITIVES",
+            "rank": 5,
+            "logit": 0.759394,
+            "sigmoid_score": 0.681222,
+            "calibrated": false
+          }
+        ],
+        "adr": [
+          {
+            "label_id": "C0027497",
+            "label_name": "Nausea",
+            "rank": 1,
+            "logit": 1.095293,
+            "sigmoid_score": 0.749377,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0018681",
+            "label_name": "Headache",
+            "rank": 2,
+            "logit": 1.006319,
+            "sigmoid_score": 0.732299,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0012833",
+            "label_name": "Dizziness",
+            "rank": 3,
+            "logit": 0.393236,
+            "sigmoid_score": 0.597061,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0011991",
+            "label_name": "Diarrhoea",
+            "rank": 4,
+            "logit": 0.198181,
+            "sigmoid_score": 0.549384,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0042963",
+            "label_name": "Vomiting",
+            "rank": 5,
+            "logit": 0.113868,
+            "sigmoid_score": 0.528436,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0013395",
+            "label_name": "Dyspepsia",
+            "rank": 6,
+            "logit": -0.151441,
+            "sigmoid_score": 0.462212,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0004093",
+            "label_name": "Asthenia",
+            "rank": 7,
+            "logit": -0.158027,
+            "sigmoid_score": 0.460575,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0030193",
+            "label_name": "Pain",
+            "rank": 8,
+            "logit": -0.337031,
+            "sigmoid_score": 0.416531,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0687713",
+            "label_name": "Gastrointestinal pain",
+            "rank": 9,
+            "logit": -0.392842,
+            "sigmoid_score": 0.403033,
+            "calibrated": false
+          },
+          {
+            "label_id": "C0011603",
+            "label_name": "Dermatitis",
+            "rank": 10,
+            "logit": -0.395605,
+            "sigmoid_score": 0.402369,
+            "calibrated": false
+          }
+        ],
+        "indication": [
+          {
+            "label_id": "D005128",
+            "label_name": "Eye Diseases",
+            "rank": 1,
+            "logit": 4.885213,
+            "sigmoid_score": 0.992499,
+            "calibrated": false
+          },
+          {
+            "label_id": "D006470",
+            "label_name": "Hemorrhage",
+            "rank": 2,
+            "logit": 2.421561,
+            "sigmoid_score": 0.918457,
+            "calibrated": false
+          },
+          {
+            "label_id": "D011537",
+            "label_name": "Pruritus",
+            "rank": 3,
+            "logit": 2.209178,
+            "sigmoid_score": 0.901071,
+            "calibrated": false
+          },
+          {
+            "label_id": "D000740",
+            "label_name": "Anemia",
+            "rank": 4,
+            "logit": 1.491768,
+            "sigmoid_score": 0.816343,
+            "calibrated": false
+          },
+          {
+            "label_id": "D004478",
+            "label_name": "Ectoparasitic Infestations",
+            "rank": 5,
+            "logit": 1.382556,
+            "sigmoid_score": 0.799401,
+            "calibrated": false
+          },
+          {
+            "label_id": "D005334",
+            "label_name": "Fever",
+            "rank": 6,
+            "logit": 0.949973,
+            "sigmoid_score": 0.72111,
+            "calibrated": false
+          },
+          {
+            "label_id": "D018798",
+            "label_name": "Anemia, Iron-Deficiency",
+            "rank": 7,
+            "logit": 0.693612,
+            "sigmoid_score": 0.66677,
+            "calibrated": false
+          },
+          {
+            "label_id": "D006484",
+            "label_name": "Hemorrhoids",
+            "rank": 8,
+            "logit": 0.552477,
+            "sigmoid_score": 0.63471,
+            "calibrated": false
+          },
+          {
+            "label_id": "D000152",
+            "label_name": "Acne Vulgaris",
+            "rank": 9,
+            "logit": 0.097511,
+            "sigmoid_score": 0.524358,
+            "calibrated": false
+          },
+          {
+            "label_id": "D010032",
+            "label_name": "Otitis Externa",
+            "rank": 10,
+            "logit": 0.090349,
+            "sigmoid_score": 0.522572,
+            "calibrated": false
+          }
+        ],
+        "mechanism": [
+          {
+            "label_id": "P51649",
+            "label_name": "Succinate-semialdehyde dehydrogenase, mitochondrial",
+            "rank": 1,
+            "logit": -1.192889,
+            "sigmoid_score": 0.232743,
+            "calibrated": false
+          },
+          {
+            "label_id": "P05091",
+            "label_name": "Aldehyde dehydrogenase, mitochondrial",
+            "rank": 2,
+            "logit": -1.467489,
+            "sigmoid_score": 0.187325,
+            "calibrated": false
+          },
+          {
+            "label_id": "O75762",
+            "label_name": "Transient receptor potential cation channel subfamily A member 1",
+            "rank": 3,
+            "logit": -1.497841,
+            "sigmoid_score": 0.182748,
+            "calibrated": false
+          },
+          {
+            "label_id": "P07202",
+            "label_name": "Thyroid peroxidase",
+            "rank": 4,
+            "logit": -1.631454,
+            "sigmoid_score": 0.163631,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q16739",
+            "label_name": "Ceramide glucosyltransferase",
+            "rank": 5,
+            "logit": -1.756636,
+            "sigmoid_score": 0.147212,
+            "calibrated": false
+          },
+          {
+            "label_id": "P06280",
+            "label_name": "Alpha-galactosidase A",
+            "rank": 6,
+            "logit": -1.908081,
+            "sigmoid_score": 0.129197,
+            "calibrated": false
+          },
+          {
+            "label_id": "P23975",
+            "label_name": "Sodium-dependent noradrenaline transporter",
+            "rank": 7,
+            "logit": -2.153389,
+            "sigmoid_score": 0.104015,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q9NR96",
+            "label_name": "Toll-like receptor 9",
+            "rank": 8,
+            "logit": -2.266989,
+            "sigmoid_score": 0.093894,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q9HBA0",
+            "label_name": "Transient receptor potential cation channel subfamily V member 4",
+            "rank": 9,
+            "logit": -2.27281,
+            "sigmoid_score": 0.0934,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q7L0J3",
+            "label_name": "Synaptic vesicle glycoprotein 2A",
+            "rank": 10,
+            "logit": -2.382333,
+            "sigmoid_score": 0.08453,
+            "calibrated": false
+          }
+        ],
+        "activity": [
+          {
+            "label_id": "P22303",
+            "label_name": "Acetylcholinesterase",
+            "rank": 1,
+            "logit": 0.743117,
+            "sigmoid_score": 0.677677,
+            "calibrated": false
+          },
+          {
+            "label_id": "P02753",
+            "label_name": "Retinol-binding protein 4",
+            "rank": 2,
+            "logit": 0.142016,
+            "sigmoid_score": 0.535444,
+            "calibrated": false
+          },
+          {
+            "label_id": "P00915",
+            "label_name": "Carbonic anhydrase 1",
+            "rank": 3,
+            "logit": -0.044037,
+            "sigmoid_score": 0.488993,
+            "calibrated": false
+          },
+          {
+            "label_id": "P37840",
+            "label_name": "Alpha-synuclein",
+            "rank": 4,
+            "logit": -0.284306,
+            "sigmoid_score": 0.429398,
+            "calibrated": false
+          },
+          {
+            "label_id": "P00352",
+            "label_name": "Aldehyde dehydrogenase 1A1",
+            "rank": 5,
+            "logit": -0.324036,
+            "sigmoid_score": 0.419693,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q9H255",
+            "label_name": "Olfactory receptor 51E2",
+            "rank": 6,
+            "logit": -0.486419,
+            "sigmoid_score": 0.380738,
+            "calibrated": false
+          },
+          {
+            "label_id": "P05067",
+            "label_name": "Amyloid-beta precursor protein",
+            "rank": 7,
+            "logit": -0.745125,
+            "sigmoid_score": 0.321884,
+            "calibrated": false
+          },
+          {
+            "label_id": "P06280",
+            "label_name": "Alpha-galactosidase A",
+            "rank": 8,
+            "logit": -0.754089,
+            "sigmoid_score": 0.319931,
+            "calibrated": false
+          },
+          {
+            "label_id": "P00918",
+            "label_name": "Carbonic anhydrase 2",
+            "rank": 9,
+            "logit": -0.853243,
+            "sigmoid_score": 0.298753,
+            "calibrated": false
+          },
+          {
+            "label_id": "Q9HCG7",
+            "label_name": "Non-lysosomal glucosylceramidase",
+            "rank": 10,
+            "logit": -0.958393,
+            "sigmoid_score": 0.2772,
+            "calibrated": false
+          }
+        ]
+      },
+      "q": null,
+      "q_bands": null,
+      "atc_band": null,
+      "q_unavailable_reason": "ZERO_FALLBACK_DEGRADED",
+      "channel_qc": {
+        "atc": {
+          "q": null,
+          "band": null,
+          "unavailable_reason": "ZERO_FALLBACK_DEGRADED"
+        },
+        "adr": {
+          "q": null,
+          "band": null,
+          "unavailable_reason": "ZERO_FALLBACK_DEGRADED"
+        },
+        "indication": {
+          "q": null,
+          "band": null,
+          "unavailable_reason": "ZERO_FALLBACK_DEGRADED"
+        },
+        "mechanism": {
+          "q": null,
+          "band": null,
+          "unavailable_reason": "ZERO_FALLBACK_DEGRADED"
+        },
+        "activity": {
+          "q": null,
+          "band": null,
+          "unavailable_reason": "ZERO_FALLBACK_DEGRADED"
+        }
+      }
+    }
+  }
+}

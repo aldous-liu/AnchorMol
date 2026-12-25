@@ -1,0 +1,10 @@
+{
+  "command": "anchormol-predict --input examples/demo_drugs.csv (2 rows)",
+  "python": "3.11.16",
+  "threads": 1,
+  "cold_start_s": 6.569,
+  "first_prediction_s": 1.509,
+  "steady_state_2rows_s": 1.194,
+  "per_row_inference_s": 0.5969,
+  "note": "CPU-only, one thread; cold start includes torch import and asset load."
+}

@@ -1,0 +1,832 @@
+{
+ "artifact": "anchormol_drugcentral_external_eval/v2",
+ "caliber": {
+  "ndcg": "st3 binary on V_dev active columns",
+  "K": {
+   "atc": 5,
+   "adr": 10,
+   "indication": 10,
+   "mechanism": 10,
+   "activity": 10
+  },
+  "macro5": "equal-weight channel mean",
+  "srank_4ch_ext": "(ATC + IND + 0.5*(MECH+ACT))/3, ADR excluded",
+  "aurc": "top-1 confidence descending, risk = 1-nDCG@K, delta = aurc - no_selection",
+  "full_metrics_cohorts": [
+   "all",
+   "dissimilar_085",
+   "prospective_2020"
+  ],
+  "reduced_metrics_cohorts": {
+   "list": [
+    "dissimilar_070",
+    "prospective_2018",
+    "prospective_2022",
+    "prospective_2023"
+   ],
+   "note": "per-channel nDCG / Macro5 / S_rank_4ch_ext / n_scorable only"
+  },
+  "arms": [
+   "carry10_fulldev",
+   "unhash_mkl",
+   "mkpa_mkl",
+   "tuned_rf3inner",
+   "mkpa_lgbm",
+   "ovr_lr",
+   "mkpa_catboost",
+   "step1_tabm_full_dev",
+   "chemberta_77m",
+   "dapredict_orig",
+   "frequency_prior"
+  ],
+  "gpu_carry": false,
+  "unhash_kernel": "registered log-count MinMax (sumlog denominator + real 881-bit block)",
+  "dapredict_naming": "DAPredict-inspired local adaptation (Eq.(4) exponent differs from the printed form; local DTI/Pfam inputs)",
+  "macro_spec": "macro AUROC/AUPRC on scorable drugs (Y.sum(1)>0); *_all_drugs fields are secondary",
+  "ndcg_truncation": "min(K, width) (off-by-one fixed)",
+  "row_auroc": "sklearn.metrics.roc_auc_score per drug"
+ },
+ "cohorts": {
+  "External-All": {
+   "n": 2313,
+   "per_channel_scorable": {
+    "atc": 1026,
+    "adr": 299,
+    "indication": 209,
+    "mechanism": 185,
+    "activity": 518
+   },
+   "per_channel_pairs": {
+    "atc": 1170,
+    "adr": 11492,
+    "indication": 294,
+    "mechanism": 235,
+    "activity": 1943
+   },
+   "n_groups": 1409,
+   "s_rank": 0.32984671609466737,
+   "per_channel_ndcg": {
+    "atc": 0.46954012156836195,
+    "adr": 0.20303241218718182,
+    "indication": 0.19170541173438485,
+    "mechanism": 0.5894162092715118,
+    "activity": 0.3208016285059698
+   },
+   "macro5": 0.35489915665348204,
+   "srank_4ch_ext": 0.37211815073049587,
+   "hit5": {
+    "atc": 0.580896686159844,
+    "adr": 0.4214046822742475,
+    "indication": 0.3014354066985646,
+    "mechanism": 0.6756756756756757,
+    "activity": 0.45366795366795365
+   },
+   "hit10": {
+    "atc": 0.652046783625731,
+    "adr": 0.48494983277591974,
+    "indication": 0.3684210526315789,
+    "mechanism": 0.7081081081081081,
+    "activity": 0.5637065637065637
+   },
+   "recall10": {
+    "atc": 0.6294509421702403,
+    "adr": 0.053612852238792655,
+    "indication": 0.3279220779220779,
+    "mechanism": 0.6711711711711712,
+    "activity": 0.4152144479445099
+   },
+   "mrr": {
+    "atc": 0.4700463986793134,
+    "adr": 0.31782015098051863,
+    "indication": 0.17022636231346708,
+    "mechanism": 0.5910107730115556,
+    "activity": 0.3452376942008091
+   },
+   "row_auroc": {
+    "atc": 0.8727917056770415,
+    "adr": 0.6133377642670053,
+    "indication": 0.832814365631823,
+    "mechanism": 0.9192953914708775,
+    "activity": 0.871201255726819
+   },
+   "macro_auroc": {
+    "atc": 0.8280185734531254,
+    "adr": 0.520500718246165,
+    "indication": 0.7355228342046026,
+    "mechanism": 0.8950718975915444,
+    "activity": 0.7781308193300203
+   },
+   "macro_auprc": {
+    "atc": 0.3305166750739657,
+    "adr": 0.12146140385910031,
+    "indication": 0.21634004322837105,
+    "mechanism": 0.5048317093333747,
+    "activity": 0.22591581621579068
+   },
+   "macro_auroc_all_drugs": {
+    "atc": 0.8225364446326998,
+    "adr": 0.5190729723293457,
+    "indication": 0.7245682828831084,
+    "mechanism": 0.8886187006777403,
+    "activity": 0.7776205487034473
+   },
+   "macro_auprc_all_drugs": {
+    "atc": 0.20648199665041456,
+    "adr": 0.018248297807328964,
+    "indication": 0.06422756678171873,
+    "mechanism": 0.23898674554758556,
+    "activity": 0.14741663130109847
+   },
+   "aurc": {
+    "atc": {
+     "aurc": 0.3475820475025624,
+     "no_selection": 0.5304598784316379,
+     "delta": -0.1828778309290755,
+     "risk_at_coverage": {
+      "0.1": 0.14407549600655514,
+      "0.2": 0.21805714352472305,
+      "0.3": 0.24601283935093235,
+      "0.4": 0.2905017569351103,
+      "0.5": 0.32559573140249404,
+      "0.6": 0.3691387145010061,
+      "0.7": 0.40913161227115236,
+      "0.8": 0.45083742777088576,
+      "0.9": 0.49200987483112707,
+      "1.0": 0.5304598784316374
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "adr": {
+     "aurc": 0.8132304865004679,
+     "no_selection": 0.7969675878128182,
+     "delta": 0.01626289868764974,
+     "risk_at_coverage": {
+      "0.1": 0.8079269500231401,
+      "0.2": 0.8331370347803055,
+      "0.3": 0.8144839537202427,
+      "0.4": 0.8327159067267991,
+      "0.5": 0.8214521439826782,
+      "0.6": 0.8212399406109121,
+      "0.7": 0.8083960028715229,
+      "0.8": 0.7997459086565468,
+      "0.9": 0.7962394358197142,
+      "1.0": 0.796967587812818
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "indication": {
+     "aurc": 0.7240899972329504,
+     "no_selection": 0.8082945882656152,
+     "delta": -0.08420459103266476,
+     "risk_at_coverage": {
+      "0.1": 0.5538631387703321,
+      "0.2": 0.6397072807849526,
+      "0.3": 0.6912358948547074,
+      "0.4": 0.7204485441857889,
+      "0.5": 0.7347402440414539,
+      "0.6": 0.7527508845682439,
+      "0.7": 0.7604224769812896,
+      "0.8": 0.7823391172156475,
+      "0.9": 0.7970978026614729,
+      "1.0": 0.8082945882656153
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "mechanism": {
+     "aurc": 0.22307577527016745,
+     "no_selection": 0.4105837907284881,
+     "delta": -0.18750801545832066,
+     "risk_at_coverage": {
+      "0.1": 0.14720306080362475,
+      "0.2": 0.15192013196863696,
+      "0.3": 0.1281340560147958,
+      "0.4": 0.1330029611577235,
+      "0.5": 0.13312032814511254,
+      "0.6": 0.18326784540504867,
+      "0.7": 0.24501901450153127,
+      "0.8": 0.32457437167846853,
+      "0.9": 0.37393219229824426,
+      "1.0": 0.4105837907284881
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "activity": {
+     "aurc": 0.5725078118275685,
+     "no_selection": 0.6791983714940302,
+     "delta": -0.10669055966646168,
+     "risk_at_coverage": {
+      "0.1": 0.4321969190762609,
+      "0.2": 0.47919698463799254,
+      "0.3": 0.5177537457843636,
+      "0.4": 0.5567828684401881,
+      "0.5": 0.5671047502132119,
+      "0.6": 0.5908795620521758,
+      "0.7": 0.6151295770127316,
+      "0.8": 0.6320182165649196,
+      "0.9": 0.6548171229998119,
+      "1.0": 0.67919837149403
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    }
+   },
+   "n_scorable": {
+    "atc": 1026,
+    "adr": 299,
+    "indication": 209,
+    "mechanism": 185,
+    "activity": 518
+   },
+   "n_pos": {
+    "atc": 1170,
+    "adr": 11492,
+    "indication": 294,
+    "mechanism": 235,
+    "activity": 1943
+   }
+  },
+  "External-Dissimilar": {
+   "n": 2275,
+   "per_channel_scorable": {
+    "atc": 1008,
+    "adr": 293,
+    "indication": 207,
+    "mechanism": 185,
+    "activity": 510
+   },
+   "per_channel_pairs": {
+    "atc": 1148,
+    "adr": 11316,
+    "indication": 292,
+    "mechanism": 235,
+    "activity": 1913
+   },
+   "n_groups": 1389,
+   "s_rank": 0.32857953018379543,
+   "per_channel_ndcg": {
+    "atc": 0.46516130517118703,
+    "adr": 0.20473839191766913,
+    "indication": 0.191142178997519,
+    "mechanism": 0.5894162092715118,
+    "activity": 0.3171362800261011
+   },
+   "macro5": 0.35351887307679764,
+   "srank_4ch_ext": 0.36985990960583753,
+   "hit5": {
+    "atc": 0.5773809523809523,
+    "adr": 0.42662116040955633,
+    "indication": 0.2995169082125604,
+    "mechanism": 0.6756756756756757,
+    "activity": 0.45098039215686275
+   },
+   "hit10": {
+    "atc": 0.6498015873015873,
+    "adr": 0.4880546075085324,
+    "indication": 0.3671497584541063,
+    "mechanism": 0.7081081081081081,
+    "activity": 0.5627450980392157
+   },
+   "recall10": {
+    "atc": 0.6274636243386243,
+    "adr": 0.05434903445657413,
+    "indication": 0.3262594893029675,
+    "mechanism": 0.6711711711711712,
+    "activity": 0.4128387268665153
+   },
+   "mrr": {
+    "atc": 0.4656032808885523,
+    "adr": 0.3198910227622765,
+    "indication": 0.17019457855093867,
+    "mechanism": 0.5910107730115556,
+    "activity": 0.34159686457732796
+   },
+   "row_auroc": {
+    "atc": 0.8720326711478011,
+    "adr": 0.6138041445942096,
+    "indication": 0.831735009395107,
+    "mechanism": 0.9192953914708775,
+    "activity": 0.870985407350406
+   },
+   "macro_auroc": {
+    "atc": 0.8317195827559998,
+    "adr": 0.5192211201737966,
+    "indication": 0.7359333746273392,
+    "mechanism": 0.8950718975915444,
+    "activity": 0.7798328928016784
+   },
+   "macro_auprc": {
+    "atc": 0.3281895659542448,
+    "adr": 0.12185967400405166,
+    "indication": 0.21193941717582343,
+    "mechanism": 0.5048317093333747,
+    "activity": 0.2262287478134779
+   },
+   "macro_auroc_all_drugs": {
+    "atc": 0.826363589126145,
+    "adr": 0.5182587009153475,
+    "indication": 0.7240212098590076,
+    "mechanism": 0.8884285622700558,
+    "activity": 0.7791648807967626
+   },
+   "macro_auprc_all_drugs": {
+    "atc": 0.20582456567437468,
+    "adr": 0.0183213186979467,
+    "indication": 0.059825110616576346,
+    "mechanism": 0.23941209836049124,
+    "activity": 0.14665016419296473
+   },
+   "aurc": {
+    "atc": {
+     "aurc": 0.3522939338519988,
+     "no_selection": 0.5348386948288129,
+     "delta": -0.18254476097681405,
+     "risk_at_coverage": {
+      "0.1": 0.1542021331850154,
+      "0.2": 0.21537463974012971,
+      "0.3": 0.251677463189068,
+      "0.4": 0.29338484304518303,
+      "0.5": 0.3303209313512905,
+      "0.6": 0.3754117148688118,
+      "0.7": 0.4150016104443324,
+      "0.8": 0.45604518704516944,
+      "0.9": 0.49668212082217533,
+      "1.0": 0.5348386948288123
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "adr": {
+     "aurc": 0.8115900349474297,
+     "no_selection": 0.7952616080823309,
+     "delta": 0.016328426865098722,
+     "risk_at_coverage": {
+      "0.1": 0.8013037414032484,
+      "0.2": 0.8303088489291243,
+      "0.3": 0.8102676799411573,
+      "0.4": 0.8301571969169949,
+      "0.5": 0.8165604219000118,
+      "0.6": 0.8261092486874976,
+      "0.7": 0.8103481017706103,
+      "0.8": 0.800482173632739,
+      "0.9": 0.7951013282105812,
+      "1.0": 0.7952616080823307
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "indication": {
+     "aurc": 0.7242529973176838,
+     "no_selection": 0.8088578210024809,
+     "delta": -0.08460482368479716,
+     "risk_at_coverage": {
+      "0.1": 0.5538631387703321,
+      "0.2": 0.6309196534870246,
+      "0.3": 0.6964321149906133,
+      "0.4": 0.717080454356702,
+      "0.5": 0.7395479363491462,
+      "0.6": 0.7547891981534717,
+      "0.7": 0.7608089602874468,
+      "0.8": 0.7826264651325406,
+      "0.9": 0.7976042306470801,
+      "1.0": 0.8088578210024812
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "mechanism": {
+     "aurc": 0.22307577527016745,
+     "no_selection": 0.4105837907284881,
+     "delta": -0.18750801545832066,
+     "risk_at_coverage": {
+      "0.1": 0.14720306080362475,
+      "0.2": 0.15192013196863696,
+      "0.3": 0.1281340560147958,
+      "0.4": 0.1330029611577235,
+      "0.5": 0.13312032814511254,
+      "0.6": 0.18326784540504867,
+      "0.7": 0.24501901450153127,
+      "0.8": 0.32457437167846853,
+      "0.9": 0.37393219229824426,
+      "1.0": 0.4105837907284881
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "activity": {
+     "aurc": 0.5811812975146672,
+     "no_selection": 0.6828637199738989,
+     "delta": -0.10168242245923176,
+     "risk_at_coverage": {
+      "0.1": 0.469874233615474,
+      "0.2": 0.4879272913142158,
+      "0.3": 0.5269411341665299,
+      "0.4": 0.5591120821878837,
+      "0.5": 0.5739979467750803,
+      "0.6": 0.5966286104491374,
+      "0.7": 0.6193189004337,
+      "0.8": 0.6359322369046226,
+      "0.9": 0.6592168193261289,
+      "1.0": 0.6828637199738987
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    }
+   },
+   "n_scorable": {
+    "atc": 1008,
+    "adr": 293,
+    "indication": 207,
+    "mechanism": 185,
+    "activity": 510
+   },
+   "n_pos": {
+    "atc": 1148,
+    "adr": 11316,
+    "indication": 292,
+    "mechanism": 235,
+    "activity": 1913
+   }
+  },
+  "External-Dissimilar-070": {
+   "n": 2048,
+   "per_channel_scorable": {
+    "atc": 894,
+    "adr": 264,
+    "indication": 194,
+    "mechanism": 172,
+    "activity": 455
+   },
+   "per_channel_pairs": {
+    "atc": 1016,
+    "adr": 10265,
+    "indication": 272,
+    "mechanism": 221,
+    "activity": 1711
+   },
+   "n_groups": 1301,
+   "s_rank": 0.3114261012704929,
+   "per_channel_ndcg": {
+    "atc": 0.4271578819261248,
+    "adr": 0.2080637820971833,
+    "indication": 0.1793007265544678,
+    "mechanism": 0.5612906902048238,
+    "activity": 0.30107333880356746
+   },
+   "macro5": 0.3353772839172334,
+   "srank_4ch_ext": 0.3458802076615961,
+   "hit5": {},
+   "hit10": {},
+   "recall10": {},
+   "mrr": {},
+   "row_auroc": {},
+   "macro_auroc": {},
+   "macro_auprc": {},
+   "macro_auroc_all_drugs": {},
+   "macro_auprc_all_drugs": {},
+   "aurc": {},
+   "n_scorable": {
+    "atc": 894,
+    "adr": 264,
+    "indication": 194,
+    "mechanism": 172,
+    "activity": 455
+   },
+   "n_pos": {
+    "atc": 1016,
+    "adr": 10265,
+    "indication": 272,
+    "mechanism": 221,
+    "activity": 1711
+   }
+  },
+  "Prospective-2018": {
+   "n": 78,
+   "per_channel_scorable": {
+    "atc": 45,
+    "adr": 15,
+    "indication": 12,
+    "mechanism": 30,
+    "activity": 44
+   },
+   "per_channel_pairs": {
+    "atc": 46,
+    "adr": 200,
+    "indication": 13,
+    "mechanism": 51,
+    "activity": 160
+   },
+   "n_groups": 73,
+   "s_rank": 0.2255848713920025,
+   "per_channel_ndcg": {
+    "atc": 0.2588602736528324,
+    "adr": 0.2317029641620463,
+    "indication": 0.1111111111111111,
+    "mechanism": 0.3762089617622315,
+    "activity": 0.2251213115218091
+   },
+   "macro5": 0.24060092444200606,
+   "srank_4ch_ext": 0.22354550713532126,
+   "hit5": {},
+   "hit10": {},
+   "recall10": {},
+   "mrr": {},
+   "row_auroc": {},
+   "macro_auroc": {},
+   "macro_auprc": {},
+   "macro_auroc_all_drugs": {},
+   "macro_auprc_all_drugs": {},
+   "aurc": {},
+   "n_scorable": {
+    "atc": 45,
+    "adr": 15,
+    "indication": 12,
+    "mechanism": 30,
+    "activity": 44
+   },
+   "n_pos": {
+    "atc": 46,
+    "adr": 200,
+    "indication": 13,
+    "mechanism": 51,
+    "activity": 160
+   }
+  },
+  "Prospective-2020": {
+   "n": 66,
+   "per_channel_scorable": {
+    "atc": 35,
+    "adr": 13,
+    "indication": 9,
+    "mechanism": 28,
+    "activity": 40
+   },
+   "per_channel_pairs": {
+    "atc": 35,
+    "adr": 89,
+    "indication": 10,
+    "mechanism": 46,
+    "activity": 151
+   },
+   "n_groups": 61,
+   "s_rank": 0.1949202073800169,
+   "per_channel_ndcg": {
+    "atc": 0.24710606612507022,
+    "adr": 0.1581588452287417,
+    "indication": 0.1111111111111111,
+    "mechanism": 0.3368629662462343,
+    "activity": 0.1897466478640549
+   },
+   "macro5": 0.20859712731504243,
+   "srank_4ch_ext": 0.2071739947637753,
+   "hit5": {
+    "atc": 0.3142857142857143,
+    "adr": 0.46153846153846156,
+    "indication": 0.1111111111111111,
+    "mechanism": 0.42857142857142855,
+    "activity": 0.3
+   },
+   "hit10": {
+    "atc": 0.45714285714285713,
+    "adr": 0.5384615384615384,
+    "indication": 0.1111111111111111,
+    "mechanism": 0.42857142857142855,
+    "activity": 0.3
+   },
+   "recall10": {
+    "atc": 0.45714285714285713,
+    "adr": 0.1876896912611198,
+    "indication": 0.1111111111111111,
+    "mechanism": 0.39285714285714285,
+    "activity": 0.20603256499597963
+   },
+   "mrr": {
+    "atc": 0.26194883900978666,
+    "adr": 0.23571980228606734,
+    "indication": 0.12891071878977906,
+    "mechanism": 0.3559426247371173,
+    "activity": 0.24495698880667865
+   },
+   "row_auroc": {
+    "atc": 0.8115569823434992,
+    "adr": 0.7374328059387059,
+    "indication": 0.7061026543785164,
+    "mechanism": 0.856139998654282,
+    "activity": 0.8108045197097871
+   },
+   "macro_auroc": {
+    "atc": 0.6089201995987907,
+    "adr": 0.4734916734916735,
+    "indication": 0.675,
+    "mechanism": 0.8309270809270809,
+    "activity": 0.742537635629741
+   },
+   "macro_auprc": {
+    "atc": 0.25026636311689876,
+    "adr": 0.2577963327963328,
+    "indication": 0.49873015873015875,
+    "mechanism": 0.5823432498432498,
+    "activity": 0.3515425939741465
+   },
+   "macro_auroc_all_drugs": {
+    "atc": 0.5970206876456876,
+    "adr": 0.49152384588372494,
+    "indication": 0.5692307692307692,
+    "mechanism": 0.8564708939708939,
+    "activity": 0.7687629587780794
+   },
+   "macro_auprc_all_drugs": {
+    "atc": 0.18728747087801542,
+    "adr": 0.06748306417458382,
+    "indication": 0.11810233867897568,
+    "mechanism": 0.5028136813481642,
+    "activity": 0.33549870422500383
+   },
+   "aurc": {
+    "atc": {
+     "aurc": 0.6129207200278207,
+     "no_selection": 0.7528939338749299,
+     "delta": -0.13997321384710915,
+     "risk_at_coverage": {
+      "0.1": 0.6532867981913646,
+      "0.2": 0.37330674182363693,
+      "0.3": 0.4529288581085455,
+      "0.4": 0.5344441027995714,
+      "0.5": 0.5823454132885556,
+      "0.6": 0.6420103542473333,
+      "0.7": 0.6992886975677601,
+      "0.8": 0.7089745602008052,
+      "0.9": 0.7297277401757045,
+      "1.0": 0.7528939338749299
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "adr": {
+     "aurc": 0.8676295189991639,
+     "no_selection": 0.8418411547712583,
+     "delta": 0.025788364227905536,
+     "risk_at_coverage": {
+      "0.1": 1.0,
+      "0.2": 0.8635040919274815,
+      "0.3": 0.8976280689456111,
+      "0.4": 0.8119582003610402,
+      "0.5": 0.8432985003008668,
+      "0.6": 0.850856037379693,
+      "0.7": 0.8674275887819493,
+      "0.8": 0.8542780176464954,
+      "0.9": 0.8455035298772421,
+      "1.0": 0.8418411547712583
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "mechanism": {
+     "aurc": 0.4365397275740686,
+     "no_selection": 0.6631370337537658,
+     "delta": -0.22659730617969714,
+     "risk_at_coverage": {
+      "0.1": 0.0057026393477707105,
+      "0.2": 0.11646111644614937,
+      "0.3": 0.2584796181381798,
+      "0.4": 0.42554401253371793,
+      "0.5": 0.5048454960789599,
+      "0.6": 0.5334021732414964,
+      "0.7": 0.5783918472552719,
+      "0.8": 0.6167198611411563,
+      "0.9": 0.6627134778042176,
+      "1.0": 0.6631370337537658
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    },
+    "activity": {
+     "aurc": 0.7224423657939194,
+     "no_selection": 0.8102533521359451,
+     "delta": -0.08781098634202567,
+     "risk_at_coverage": {
+      "0.1": 0.6785307064685239,
+      "0.2": 0.6486427240841504,
+      "0.3": 0.7657618160561003,
+      "0.4": 0.6755136080775339,
+      "0.5": 0.6729125475644561,
+      "0.6": 0.6918884619261861,
+      "0.7": 0.7289333601942073,
+      "0.8": 0.7628166901699314,
+      "0.9": 0.7891703912621613,
+      "1.0": 0.8102533521359451
+     },
+     "tie_rule": "uniform tie-breaking (block-average risk)"
+    }
+   },
+   "n_scorable": {
+    "atc": 35,
+    "adr": 13,
+    "indication": 9,
+    "mechanism": 28,
+    "activity": 40
+   },
+   "n_pos": {
+    "atc": 35,
+    "adr": 89,
+    "indication": 10,
+    "mechanism": 46,
+    "activity": 151
+   }
+  },
+  "Prospective-2022": {
+   "n": 47,
+   "per_channel_scorable": {
+    "atc": 24,
+    "adr": 8,
+    "indication": 7,
+    "mechanism": 22,
+    "activity": 28
+   },
+   "per_channel_pairs": {
+    "atc": 24,
+    "adr": 70,
+    "indication": 7,
+    "mechanism": 33,
+    "activity": 119
+   },
+   "n_groups": 46,
+   "s_rank": 0.21166337707759564,
+   "per_channel_ndcg": {
+    "atc": 0.28174414613095483,
+    "adr": 0.16074908505292795,
+    "indication": 0.14285714285714285,
+    "mechanism": 0.3099246008802916,
+    "activity": 0.21268166765842228
+   },
+   "macro5": 0.22159132851594793,
+   "srank_4ch_ext": 0.22863480775248488,
+   "hit5": {},
+   "hit10": {},
+   "recall10": {},
+   "mrr": {},
+   "row_auroc": {},
+   "macro_auroc": {},
+   "macro_auprc": {},
+   "macro_auroc_all_drugs": {},
+   "macro_auprc_all_drugs": {},
+   "aurc": {},
+   "n_scorable": {
+    "atc": 24,
+    "adr": 8,
+    "indication": 7,
+    "mechanism": 22,
+    "activity": 28
+   },
+   "n_pos": {
+    "atc": 24,
+    "adr": 70,
+    "indication": 7,
+    "mechanism": 33,
+    "activity": 119
+   }
+  },
+  "Prospective-2023": {
+   "n": 40,
+   "per_channel_scorable": {
+    "atc": 20,
+    "adr": 6,
+    "indication": 7,
+    "mechanism": 20,
+    "activity": 25
+   },
+   "per_channel_pairs": {
+    "atc": 20,
+    "adr": 18,
+    "indication": 7,
+    "mechanism": 30,
+    "activity": 74
+   },
+   "n_groups": 40,
+   "s_rank": 0.1961603043106612,
+   "per_channel_ndcg": {
+    "atc": 0.2880929753571458,
+    "adr": 0.11452458599747149,
+    "indication": 0.14285714285714285,
+    "mechanism": 0.2909170609683208,
+    "activity": 0.1874159650934486
+   },
+   "macro5": 0.20476154605470592,
+   "srank_4ch_ext": 0.2233722104150578,
+   "hit5": {},
+   "hit10": {},
+   "recall10": {},
+   "mrr": {},
+   "row_auroc": {},
+   "macro_auroc": {},
+   "macro_auprc": {},
+   "macro_auroc_all_drugs": {},
+   "macro_auprc_all_drugs": {},
+   "aurc": {},
+   "n_scorable": {
+    "atc": 20,
+    "adr": 6,
+    "indication": 7,
+    "mechanism": 20,
+    "activity": 25
+   },
+   "n_pos": {
+    "atc": 20,
+    "adr": 18,
+    "indication": 7,
+    "mechanism": 30,
+    "activity": 74
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+model_version: carry10_fulldev
+framework: AnchorMol
+package_version: 1.0.0
+
+seeds: [20261113, 20261114, 20261115, 20261116, 20261117,
+        20261118, 20261119, 20261120, 20261121, 20261122]
+folds: 5
+models_per_fold: 3
+
+channels:
+  atc: 179
+  adr: 393
+  indication: 668
+  mechanism: 242
+  activity: 721
+
+top_k:
+  atc: 5
+  adr: 10
+  indication: 10
+  mechanism: 10
+  activity: 10
+
+features:
+  views: [M, K, P, A]
+  width: 5143
+  spans:
+    M1: [0, 1024]
+    M2: [1024, 2048]
+    K: [2048, 2214]
+    P: [2214, 3095]
+    A1: [3095, 4119]
+    A2: [4119, 5143]
+  pubchem_fp881:
+    external_payload_bytes: 111
+    external_hex_chars: 222
+    external_bit_order: "MSB-first within each byte; bit 881 = 0x80 of final byte; low 7 bits padding"
+    model_mapping: "column k<880 -> external bit 8*(k//8)+7-(k%8); column 880 -> external bit 881"
+    note: "historical A_v1 payloads all have final byte 0x00, so this mapping is bit-identical to the frozen little-endian decode on every historical input"
+
+anchors:
+  standardize: "row z-score with max(sd, 1e-8)"
+  merge: "per-fold standardize -> column-wise nan-mean over folds -> full-width row z-score"
+  vocab: "ordered active dev columns (entity_id order)"
+
+adr_prior:
+  source: dev rows
+  formula: "pi=(n_v+0.5)/(N+1); log(pi/(1-pi))"
+  dtype: float64 -> float32
+
+network:
+  bottleneck_dim: 256
+  nhead: 4
+  ff: 512
+  dropout: 0.15
+  tokens: [M1, M2, K, P, A1, A2]
+  transformer_layers: 2
+  norm_first: true
+  activation: gelu
+  affine: false
+  adapter_dim: 64
+  beta: 2.0
+
+ema:
+  decay: 0.995
+  warmup_epochs: 5
+
+qc:
+  support_blocks: [M, K, P, A]
+  support: "4-block equal-weight average MKPA Tanimoto per (query, reference) pair, then top-5 mean over dev positive references"
+  thresholds: "cluster/fold-excluded development tertiles; exploratory structural support (non-OOF)"

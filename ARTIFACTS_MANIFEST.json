@@ -1,0 +1,446 @@
+{
+  "version": "1.0.0",
+  "framework": "AnchorMol",
+  "model_version": "carry10_fulldev",
+  "source": "V5 phase6 stage0_anchors_v2_2 + carry10_fulldev weights",
+  "artifacts": [
+    {
+      "path": "anchors/fold0_atc.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold0_atc.npz",
+      "source_sha256": "6837a8a307b8e1d8284eadff43df47894949491a8eca1a2190ab1d3ebe939a01",
+      "bytes": 8118975,
+      "sha256": "a897287737a26818b29446026351c81137fedd8ed70eb486628f27bae3805f24",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold0_adr.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold0_adr.npz",
+      "source_sha256": "a439023929a90536362e2372f6b29efb62340983939c938dd11a4cdb77d8d8bc",
+      "bytes": 20252896,
+      "sha256": "ab629edc19ba19ef90d5a48d1e6357fc562ce13e5b5e2d241bb8ad6c0cc3533a",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold0_indication.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold0_indication.npz",
+      "source_sha256": "22f4ab24226862b9f40749cc9f97744af11b7aad5d42b2003df22dad77bd7249",
+      "bytes": 25779536,
+      "sha256": "5a5edc3eeb3c296e62dbb3641237c1697a46cbaef66dc4f05812b3d54ae47eb5",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold0_mechanism.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold0_mechanism.npz",
+      "source_sha256": "60d6303dd61f4c0ee0605c8b09fd5efce499c2deb27f11e9b5c6336ae71f4762",
+      "bytes": 8655138,
+      "sha256": "3c74171c1b28d05a84685ce353d1b90196d1e26029651b6cb4694f0f74959c4d",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold0_activity.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold0_activity.npz",
+      "source_sha256": "ce265eadc7d7d385b0783cab9e7002a7dd3138f45cc168add47dd027e2d176b2",
+      "bytes": 26882433,
+      "sha256": "fee800eabe08a9f64054aea2cad8f9afe2cfb8fdcbf6cfb214f85e30c3911a9d",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold1_atc.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold1_atc.npz",
+      "source_sha256": "b0f2495bd1f43b706a90d56077be21d36b21daa88e42116e9ec8dd10d70c9763",
+      "bytes": 8330747,
+      "sha256": "8a6eec3e9b9582fc8db04bb5c2d7873c643a9bd9d6e9a66ceff1e1ed2c76c0f5",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold1_adr.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold1_adr.npz",
+      "source_sha256": "e7197ff78576a9edec3847c2d6cd79d8b27faf07995dd337991152a9e9cd879a",
+      "bytes": 20082153,
+      "sha256": "e3d3c9aa0f54491ee152f2e25d88002560449a4bba16081c442deda229c9bbd0",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold1_indication.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold1_indication.npz",
+      "source_sha256": "9f0fbca80d33d43356b2e420ddb1463d83c6ee7468e7797d7fa352314d54f439",
+      "bytes": 25662783,
+      "sha256": "d03a038a4b014005789faba31505591aa8147d16f420eb465e2b6e42dc6799ad",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold1_mechanism.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold1_mechanism.npz",
+      "source_sha256": "be5ffb4fa9d9efc467901a885637f21cf914ec0e02b0896660d5139a2c054901",
+      "bytes": 8799927,
+      "sha256": "4560c0fca8d42cd56f2ac9f14e84605e640021b510a3b574525a549ee02408f7",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold1_activity.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold1_activity.npz",
+      "source_sha256": "3398f124e31f83d423324221e73b1d30ae59daf5dc305c563771f72c2fb32e78",
+      "bytes": 26454568,
+      "sha256": "391eb4b15db255bec700d2b9206e7130a0d6476cd48eb0c8e4b528c580208029",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold2_atc.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold2_atc.npz",
+      "source_sha256": "d11bda98062af05ede2deeb787fd135060542192ee16fbf5522ccd828376989b",
+      "bytes": 8323275,
+      "sha256": "6057f6e0dec53966ce709092286744fab540334999b46912655b170e2b51b984",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold2_adr.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold2_adr.npz",
+      "source_sha256": "69751de97a07d235cc6d462ddafc1482d50e5ee7428c2066c754c916ba243d68",
+      "bytes": 20160476,
+      "sha256": "8352115ed0ce393b5bc1d274a30f65798ec6f3c1727b22c9ff5e3cd4dd084ef8",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold2_indication.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold2_indication.npz",
+      "source_sha256": "867e8e63c4b32f59bb78615925aeb7fba25223a13a8a54b8fe88cc9611325c85",
+      "bytes": 24847070,
+      "sha256": "34522a10ed0d0d94e800b3aba3e795cc4401b31b07911da235b06924bcc70226",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold2_mechanism.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold2_mechanism.npz",
+      "source_sha256": "102bbfef0e3d5c68cf4e3ac47cb99bf7496df227b63a6f51654ece9c086222d7",
+      "bytes": 8913597,
+      "sha256": "d82dc98ebb31875b7acd61be2a5dcb565c1baf38e369347e865dd5ec19114501",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold2_activity.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold2_activity.npz",
+      "source_sha256": "d2b24778516c60e3f08edaa88e0435f143822c1f2ef0fb50368aa9a669307aa3",
+      "bytes": 26601400,
+      "sha256": "09d68cf2fe16bac0cc19e7bc1fa1db70127d7f8a2a6f34939a593ed8784ba5e5",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold3_atc.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold3_atc.npz",
+      "source_sha256": "9ffb68869e718c3aae0a02399241aae6faccceb09a334c613bdcbc3092b8151e",
+      "bytes": 8293918,
+      "sha256": "fcd991c237805c2011139dbcd9554abbe041d15d26c58b5655c7db5a05612d1a",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold3_adr.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold3_adr.npz",
+      "source_sha256": "d607152265be97b0ea7f8c6e33b2784240dd274dba5a7c97696c4e8f0fa7f7ba",
+      "bytes": 20178922,
+      "sha256": "5ae686f0235fcfbf784df7771375abb6eba04de9314b4b3594e7c38394d10bcd",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold3_indication.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold3_indication.npz",
+      "source_sha256": "f2c8b0546c5bf8ec1b4357bf7e7994aa5d6e9916d9193da0322d9a081fe4d4cb",
+      "bytes": 26394345,
+      "sha256": "83b2de0f33386594b398f2588eb58c4d61f90d478b4716bb16a5cecd29529210",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold3_mechanism.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold3_mechanism.npz",
+      "source_sha256": "cabdb076146b253ff826fed55f11c26bb6854658da2539124537077b89931dd8",
+      "bytes": 8373763,
+      "sha256": "c945ca8a4ddb179b191177c162c6d592730ce285a0515ce82a17e0b519817cb4",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold3_activity.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold3_activity.npz",
+      "source_sha256": "f2990b90b90dbfd568bdd69b30dcffce7a4d5577c6f19dca7cea238c62b5551d",
+      "bytes": 24591897,
+      "sha256": "7f1eadd34a8c8934b446902451f692d2c0473a762b7a0870ebe56b2824a560d5",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold4_atc.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold4_atc.npz",
+      "source_sha256": "8f7e6cd3c3f9291a46df8fe1f11568c957d5da536f4e7f84dca623b1e1a70095",
+      "bytes": 8365696,
+      "sha256": "0a14eddb610982d6ebdcdef4e12d01e778ea68f0658a9e1afa130ac0962b9358",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold4_adr.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold4_adr.npz",
+      "source_sha256": "cb37a91d7e99ed4a16e70c7fbf1db2f8ce191bcf2f44c3c105fcb544d3e516dd",
+      "bytes": 20188400,
+      "sha256": "61f09a9bcaa666f59f732baad9fefc10f9cbc0cbead3d7327ecdbf6c56c15edc",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold4_indication.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold4_indication.npz",
+      "source_sha256": "ef8bbc1436780d601b4c589a9bfe928c54e9578e11f1040020681a8ed36150ab",
+      "bytes": 25129325,
+      "sha256": "9f0a718008fc2fdb24d6b5e1129dac0b7f8e02a7228ff94aa2e6c91a7f0bc95b",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold4_mechanism.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold4_mechanism.npz",
+      "source_sha256": "7c6b9aa6355731eea5fb4f1e4e5e6f5b4f1fde130949d249fa578d762d31bfc6",
+      "bytes": 8901755,
+      "sha256": "55ee99034ed44093308e146082faf879f5df7adccc456ed399ef1fde3a411392",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "anchors/fold4_activity.npz",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/stage0_anchors_v2_2/fold4_activity.npz",
+      "source_sha256": "20b952a28f3a8f3673b023e276bbc8653b84bbb713b1d8d6f362e88104444f16",
+      "bytes": 25533973,
+      "sha256": "ab446568fd6141491b6a7f81246e54005be145e50890ccb9f73afdbe69208a4a",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261113.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261113.pt",
+      "source_sha256": "bcf35e524d23c5050a57a62d62919297e4ddafd6e8be42a131cfeb6728e7037a",
+      "bytes": 13500314,
+      "sha256": "bcf35e524d23c5050a57a62d62919297e4ddafd6e8be42a131cfeb6728e7037a",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261114.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261114.pt",
+      "source_sha256": "ff920be1f81dcaec0c4b3cc350e5ba8d44997f8081d6e2b074e3511543b594c3",
+      "bytes": 13500314,
+      "sha256": "ff920be1f81dcaec0c4b3cc350e5ba8d44997f8081d6e2b074e3511543b594c3",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261115.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261115.pt",
+      "source_sha256": "3521acf4b2fb61c1dd7cdd74d9d643d37311e34f87f560ba4fcd2cb8bdc2f5fa",
+      "bytes": 13500314,
+      "sha256": "3521acf4b2fb61c1dd7cdd74d9d643d37311e34f87f560ba4fcd2cb8bdc2f5fa",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261116.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261116.pt",
+      "source_sha256": "f4dfa57af109fef2969c80c9445cecb9ef8b8338c66593888e0c37a6db569691",
+      "bytes": 13500314,
+      "sha256": "f4dfa57af109fef2969c80c9445cecb9ef8b8338c66593888e0c37a6db569691",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261117.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261117.pt",
+      "source_sha256": "f80c56deb976a72901371c413690cefcc5083c28acd30e8b8880db49a64565f3",
+      "bytes": 13500314,
+      "sha256": "f80c56deb976a72901371c413690cefcc5083c28acd30e8b8880db49a64565f3",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261118.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261118.pt",
+      "source_sha256": "f86244f6e482fb56e5240a5657a4d7fe7998e7513a416c50b7d751de7a943a9f",
+      "bytes": 13500314,
+      "sha256": "f86244f6e482fb56e5240a5657a4d7fe7998e7513a416c50b7d751de7a943a9f",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261119.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261119.pt",
+      "source_sha256": "29a27b435be6596f544c6713f0cfa9b3ddaaed3465f1bfa33940787f835b5f4b",
+      "bytes": 13500314,
+      "sha256": "29a27b435be6596f544c6713f0cfa9b3ddaaed3465f1bfa33940787f835b5f4b",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261120.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261120.pt",
+      "source_sha256": "46911860f430f56e18659314549737829b090eb92f9173dadd6612b5a401aa84",
+      "bytes": 13500314,
+      "sha256": "46911860f430f56e18659314549737829b090eb92f9173dadd6612b5a401aa84",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261121.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261121.pt",
+      "source_sha256": "e67c21efafaf17fe0ebeb5ab8bfdd02f196c089ece0fecbf62fbe7e096195c0b",
+      "bytes": 13500314,
+      "sha256": "e67c21efafaf17fe0ebeb5ab8bfdd02f196c089ece0fecbf62fbe7e096195c0b",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "weights/carry10_fulldev_s20261122.pt",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights/carry10_fulldev_s20261122.pt",
+      "source_sha256": "03d496ec88443c7826ca35ff0008520d1fc49781f84e6a09437248aec303744f",
+      "bytes": 13500314,
+      "sha256": "03d496ec88443c7826ca35ff0008520d1fc49781f84e6a09437248aec303744f",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "meta/b_adr.npy",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/weights (dev ADR prior recomputed from A_v1)",
+      "bytes": 1700,
+      "sha256": "07f37c3b4700ea99e939aa9045010084d6f09788ca314f6a8f0fcb7f7bbb637c",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "meta/vdev_vocab_and_names.json",
+      "version": "1.0.0",
+      "source": "A_v1 entities.parquet + Data/processed name tables",
+      "bytes": 105987,
+      "sha256": "41a8085d15a04612a11c06d29ef32725a46a969ada5b2393d78b152f312fa8f6",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "meta/vdev_vocab_digest.json",
+      "version": "1.0.0",
+      "source": "mapping_audit_v2 serialization",
+      "bytes": 575,
+      "sha256": "80b2a9b868a05f095ad56c2224601d2aa31d07fc6899a2862305df6840871ec2",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "meta/confidence_thresholds.json",
+      "version": "1.0.0",
+      "source": "Model/artifacts/v5/phase6/test293_interpretability/confidence_light_v3.json",
+      "bytes": 19530,
+      "sha256": "d3692384e8bb25d7e369c597a7c761c2e93ae52c09caa2705591484d7c412f8d",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "meta/dev1368_mkpa_ref.npz",
+      "version": "1.0.0",
+      "source": "A_v1 dev split structures + positives (read-only)",
+      "bytes": 313510,
+      "sha256": "ea362df0d7c1a5cce0e2167db62a1b8b486ecb044cd369c9ba3f4abcc4abcd26",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "meta/demo_fp881_cache.json",
+      "version": "1.0.0",
+      "source": "demo drug structures",
+      "bytes": 260,
+      "sha256": "efa20b5fb60caea9f72ca02d16ebd784862ead6fa3e68e8690ad5f6d52faed86",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "meta/demo_fp881_cache.meta.json",
+      "version": "1.0.0",
+      "source": "demo drug structures",
+      "bytes": 119,
+      "sha256": "6d50b3917f4cb69673d66d406e31cd86a740e53d8c2547316117b488785e8818",
+      "availability": "bundled_verified"
+    },
+    {
+      "path": "vocab/atc.json",
+      "version": "1.0.0",
+      "source": "A_v1 entities.parquet",
+      "availability": "omitted_or_restricted",
+      "reason": "vocabulary is shipped inside meta/vdev_vocab_and_names.json"
+    },
+    {
+      "path": "vocab/adr.json",
+      "version": "1.0.0",
+      "source": "A_v1 entities.parquet",
+      "availability": "omitted_or_restricted",
+      "reason": "vocabulary is shipped inside meta/vdev_vocab_and_names.json"
+    },
+    {
+      "path": "vocab/indication.json",
+      "version": "1.0.0",
+      "source": "A_v1 entities.parquet",
+      "availability": "omitted_or_restricted",
+      "reason": "vocabulary is shipped inside meta/vdev_vocab_and_names.json"
+    },
+    {
+      "path": "vocab/mechanism.json",
+      "version": "1.0.0",
+      "source": "A_v1 entities.parquet",
+      "availability": "omitted_or_restricted",
+      "reason": "vocabulary is shipped inside meta/vdev_vocab_and_names.json"
+    },
+    {
+      "path": "vocab/activity.json",
+      "version": "1.0.0",
+      "source": "A_v1 entities.parquet",
+      "availability": "omitted_or_restricted",
+      "reason": "vocabulary is shipped inside meta/vdev_vocab_and_names.json"
+    },
+    {
+      "path": "inner_tr_idx_*",
+      "version": "1.0.0",
+      "source": "stage0_anchors_v2_2",
+      "availability": "omitted_or_restricted",
+      "reason": "fold-internal training indices not needed for inference"
+    },
+    {
+      "path": "cstar",
+      "version": "1.0.0",
+      "source": "stage0_anchors_v2_2",
+      "availability": "omitted_or_restricted",
+      "reason": "embedding calibration constant internal to training"
+    },
+    {
+      "path": "model*_allp",
+      "version": "1.0.0",
+      "source": "stage0_anchors_v2_2",
+      "availability": "omitted_or_restricted",
+      "reason": "train-only all-positive masks not needed for inference"
+    }
+  ],
+  "package_files": [
+    {
+      "path": "examples/demo_timings.json",
+      "version": "1.0.0",
+      "source": "measured on this release candidate (CPU, 1 thread)",
+      "bytes": 322,
+      "sha256": "9eef5886638049d28990812c973cca9727b6b93576057112d4e23dcc2d58ba5b",
+      "availability": "bundled_verified"
+    }
+  ],
+  "note": "artifacts = asset files verified against the asset directory root; package_files = files shipped in the release tree, pinned by bytes/sha256 for provenance and not part of the asset runtime."
+}

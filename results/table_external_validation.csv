@@ -1,0 +1,15 @@
+cohort,stratum_type,stratum_label,n,channel,aurc,no_selection,delta
+External-All,external_validation,External Validation,2313,atc,0.3475820475025624,0.5304598784316379,-0.1828778309290755
+External-All,external_validation,External Validation,2313,adr,0.8132304865004679,0.7969675878128182,0.01626289868764974
+External-All,external_validation,External Validation,2313,indication,0.7240899972329504,0.8082945882656152,-0.08420459103266476
+External-All,external_validation,External Validation,2313,mechanism,0.22307577527016745,0.4105837907284881,-0.18750801545832066
+External-All,external_validation,External Validation,2313,activity,0.5725078118275685,0.6791983714940302,-0.10669055966646168
+External-Dissimilar,external_validation,External Validation,2275,atc,0.3522939338519988,0.5348386948288129,-0.18254476097681405
+External-Dissimilar,external_validation,External Validation,2275,adr,0.8115900349474297,0.7952616080823309,0.016328426865098722
+External-Dissimilar,external_validation,External Validation,2275,indication,0.7242529973176838,0.8088578210024809,-0.08460482368479716
+External-Dissimilar,external_validation,External Validation,2275,mechanism,0.22307577527016745,0.4105837907284881,-0.18750801545832066
+External-Dissimilar,external_validation,External Validation,2275,activity,0.5811812975146672,0.6828637199738989,-0.10168242245923176
+Prospective-2020,retrospective_approval_year,Retrospective Approval-Year Strata,66,atc,0.6129207200278207,0.7528939338749299,-0.13997321384710915
+Prospective-2020,retrospective_approval_year,Retrospective Approval-Year Strata,66,adr,0.8676295189991639,0.8418411547712583,0.025788364227905536
+Prospective-2020,retrospective_approval_year,Retrospective Approval-Year Strata,66,mechanism,0.4365397275740686,0.6631370337537658,-0.22659730617969714
+Prospective-2020,retrospective_approval_year,Retrospective Approval-Year Strata,66,activity,0.7224423657939194,0.8102533521359451,-0.08781098634202567

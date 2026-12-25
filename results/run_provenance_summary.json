@@ -1,0 +1,11 @@
+{
+  "source": "results/source/holdout_read_provenance.json",
+  "verdict": "OFFLINE_READ_OF_SEALED_PREDICTIONS_ONLY",
+  "records": {
+    "offline_read_of_sealed_predictions": "YES (read-only offline aggregation)",
+    "model_forward": "NOT_PERFORMED",
+    "formal_holdout_rerun": "NOT_PERFORMED",
+    "sealed_file_rewrite": "NOT_PERFORMED"
+  },
+  "note": "Secondary metrics on the 293-drug historical holdout were computed by offline read-only aggregation of the sealed prediction archive; no model forward pass, no holdout rerun, and no sealed-file rewrite were performed."
+}

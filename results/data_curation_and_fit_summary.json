@@ -1,0 +1,50 @@
+{
+  "source_sha256": "b615b66151fdb92dde6979b4c97b6636f000e9d116e3ceb1ff4a124e242ff573",
+  "chembl37_pretraining_funnel": {
+    "note": "ChEMBL-37 isolated corpus used solely for evaluated pretrained GNN baselines, not for locked AnchorMol (carry-10).",
+    "entering_molecules": 810084,
+    "featurize_ok": 786595,
+    "featurize_failed": 23489,
+    "gate_hits_total": 40792,
+    "gates": {
+      "G-L3_canon_smiles": 19,
+      "G-L4_name_synonym": 15,
+      "G-S2_inchikey14": 0,
+      "G-S3_murcko": 40605,
+      "G-S4_tanimoto": 153,
+      "G-S6_mkpa": 0
+    },
+    "overlap_failed_and_gate": 12,
+    "overlap_all_gl3": 12,
+    "kept_molecules": 745815,
+    "s5_internal_merged": 38917,
+    "reps_after_s5": 706898,
+    "mutation_rows_dropped": 18052,
+    "sd_gt_1_groups": 12348,
+    "X_molecules_lost_at_sd": 4724,
+    "molecules_after_sd": 702174,
+    "targets_all": 6052,
+    "targets_retained_ge20": 2519,
+    "Y_molecules_lost_at_target_filter": 4075,
+    "final_rows": 1255798,
+    "final_molecules": 698099,
+    "closure_identity": "694538 + 12 + 12348 - X - Y = 698099; with X=4724,Y=4075 -> 698099"
+  },
+  "comparator_fit_counts": {
+    "tuned_rf3inner_dev_channel_fits": 1275,
+    "tuned_rf3inner_dev_five_channel_passes": 255,
+    "mkpa_catboost_dev_channel_fits": 325,
+    "mkpa_catboost_dev_five_channel_passes": 65,
+    "scaffold_resplit_rf_channel_fits_total": 2550,
+    "scaffold_resplit_rf_five_channel_passes_total": 510,
+    "six_model_stack_members": [
+      "carry10",
+      "unhash_mkl",
+      "mkpa_lgbm",
+      "mkpa_catboost",
+      "tuned_rf3",
+      "v5_best_neural"
+    ],
+    "six_model_stack_adopted": false
+  }
+}

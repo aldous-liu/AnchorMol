@@ -1,0 +1,55 @@
+AnchorMol Frozen Model Weights & Derived Reference Assets License
+(Non-Commercial Academic Research Use Only)
+
+Copyright (c) 2027 AnchorMol authors
+
+1. Covered Assets
+This license governs the frozen model parameters and derived reference assets
+distributed with AnchorMol v1.0.0 (including the GitHub Release attachment
+`anchormol_v1.0_carry10_assets.tar.gz` and any unpacked copies thereof):
+  - The 10 frozen full-development neural checkpoints (`weights/carry10_fulldev_s20261113.pt`
+    through `s20261122.pt`);
+  - The 25 frozen Stage-0 linear fold anchor files (`anchors/fold0..4_*.npz`);
+  - The development-split ADR log-odds prior (`meta/b_adr.npy`);
+  - The vocabulary ID/display-name mappings (`meta/vdev_vocab_and_names.json`,
+    `meta/vdev_vocab_digest.json`) and exploratory structural-support threshold
+    tables (`meta/confidence_thresholds.json`);
+  - The optional development MKPA structural-support reference index
+    (`meta/dev1368_mkpa_ref.npz`, derived from the development split).
+
+Source code in this repository is licensed separately under the MIT License
+(see `LICENSE`).
+
+2. Permitted Use (Non-Commercial Research Only)
+Permission is granted, free of charge, to use, copy, and run the Covered Assets
+solely for non-commercial academic research, scientific peer review, method
+benchmarking, and reproducibility verification, provided that:
+  (a) This license notice (`LICENSE-WEIGHTS`) is retained with any copy of the
+      Covered Assets; and
+  (b) Publications or public benchmarks using the Covered Assets cite the
+      accompanying AnchorMol manuscript.
+
+3. Prohibited Use
+Without prior written permission, you may NOT:
+  (a) Use the Covered Assets for commercial purposes, commercial product
+      development, or fee-based / hosted commercial services;
+  (b) Use outputs of the Covered Assets for clinical diagnosis, patient triage,
+      prescribing, or regulatory safety decisions;
+  (c) Redistribute the Covered Assets as part of a commercial software product
+      or proprietary data service.
+
+4. Third-Party Upstream Data Terms
+Identifiers, ontologies, and fingerprint definitions referenced or derived from
+upstream public resources (including PubChem, DrugCentral, ChEMBL, SIDER,
+DrugBank, CTD, WHO ATC, MeSH, UMLS, and UniProtKB) remain subject to their
+respective original licenses and terms of use. Users are responsible for
+complying with upstream terms for any downstream use.
+
+5. No Warranty and Research-Only Disclaimer
+THE COVERED ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, OR NON-INFRINGEMENT. MODEL OUTPUTS
+ARE UNCALIBRATED RANKING HYPOTHESES AND EXPLORATORY STRUCTURAL-SUPPORT SCORES
+FOR RESEARCH USE ONLY — NOT FOR CLINICAL USE. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM USE OF THE COVERED ASSETS.

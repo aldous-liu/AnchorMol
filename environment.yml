@@ -1,0 +1,11 @@
+# Optional conda environment for running AnchorMol (CPU-only inference).
+# CPU-only inference; see requirements.txt for the pip equivalent.
+name: anchormol
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - rdkit>=2023.9
+  - pytorch>=2.0
+  - pytest>=7.0
