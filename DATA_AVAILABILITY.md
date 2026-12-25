@@ -1,6 +1,6 @@
 # Data availability
 
-This repository contains **documentation, code, demo inputs, and aggregate evaluation tables only**. Model parameters and frozen fold anchors are distributed as GitHub Release `v1.0.0` attachments (`anchormol_v1.0_carry10_assets.tar.gz` and `anchormol_v1.0_carry10_assets.sha256`). This release contains **no raw training tables, no per-label ground-truth matrices, and no per-drug sealed-test predictions, labels, or sealed files**. For the 293-drug historical holdout, the repository ships **only offline-aggregated secondary metrics** (`results/source/metrics_secondary_v2.json`, `results/table_carry10_main_results.csv`, and `results/table_holdout_q_strata.csv`).
+This repository contains **documentation, code, demo inputs, and aggregate evaluation tables only**. Model parameters and frozen fold anchors are distributed as GitHub Release `v1.0.0` attachments (`anchormol_v1.0_carry10_assets.tar.gz` and `anchormol_v1.0_carry10_assets.sha256.txt`). This release contains **no raw training tables, no per-label ground-truth matrices, and no per-drug sealed-test predictions, labels, or sealed files**. For the 293-drug historical holdout, the repository ships **only offline-aggregated secondary metrics** (`results/source/metrics_secondary_v2.json`, `results/table_carry10_main_results.csv`, and `results/table_holdout_q_strata.csv`).
 
 ## Repository contents (Code: MIT `LICENSE`)
 
@@ -13,7 +13,7 @@ This repository contains **documentation, code, demo inputs, and aggregate evalu
 
 ## GitHub Release `v1.0.0` attachments (Weights & Assets: `LICENSE-WEIGHTS`, Research-Only)
 
-`anchormol_v1.0_carry10_assets.tar.gz` + `anchormol_v1.0_carry10_assets.sha256` (downloaded and verified automatically by `python scripts/download_weights.py`; see `RELEASE_ARCHIVE.json` for the authoritative byte count `568,600,249 B` and SHA-256 `a75048d25d89ea9c3f0377f860d71af68c30b1a8eb0a000a8cc5589cbbadc75a`), containing:
+`anchormol_v1.0_carry10_assets.tar.gz` + `anchormol_v1.0_carry10_assets.sha256.txt` (downloaded and verified automatically by `python scripts/download_weights.py`; see `RELEASE_ARCHIVE.json` for the authoritative byte count `568,600,249 B` and SHA-256 `a75048d25d89ea9c3f0377f860d71af68c30b1a8eb0a000a8cc5589cbbadc75a`), containing:
 
 - 10 frozen ensemble checkpoints (`carry10_fulldev_s20261113.pt` … `s20261122.pt`)
 - 25 frozen fold anchors (`fold0..4_{atc,adr,indication,mechanism,activity}.npz`), whitelisted to `vocab`, `model{0,1,2}_{W,b,good}` and byte-pinned by SHA-256

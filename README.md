@@ -34,21 +34,19 @@ python -m venv .venv && . .venv/bin/activate
 pip install -e .
 
 # Automatically download and verify frozen assets from GitHub Release v1.0.0
-# (attachments: anchormol_v1.0_carry10_assets.tar.gz + anchormol_v1.0_carry10_assets.sha256)
+# (attachments: anchormol_v1.0_carry10_assets.tar.gz + anchormol_v1.0_carry10_assets.sha256.txt)
 python scripts/download_weights.py
 
 # Run offline demo predictions
 anchormol-predict --assets ./assets --input examples/demo_drugs.csv --output demo_predictions.json
 ```
 
-A prebuilt pure-Python wheel (`anchormol-1.0.0-py3-none-any.whl`) is also attached to GitHub Release `v1.0.0` for direct `pip install` without cloning the source tree.
-
 ### Frozen asset download (GitHub Release `v1.0.0`)
 
 Because the frozen checkpoints and fold anchors exceed Git's file-size limits, they are distributed as GitHub Release `v1.0.0` attachments:
 
 - `anchormol_v1.0_carry10_assets.tar.gz` (`568,600,249 B`, SHA-256 `a75048d25d89ea9c3f0377f860d71af68c30b1a8eb0a000a8cc5589cbbadc75a`)
-- `anchormol_v1.0_carry10_assets.sha256` (sidecar checksum file)
+- `anchormol_v1.0_carry10_assets.sha256.txt` (sidecar checksum file)
 
 `python scripts/download_weights.py` requires **no manual `--url` or `--sha256`**: it resolves the GitHub Release `v1.0.0` URL from the cloned `git remote origin` (or `--repo` / `ANCHORMOL_GITHUB_REPO`), downloads the archive and checksum sidecar, verifies the exact byte count and SHA-256 against local `RELEASE_ARCHIVE.json`, validates every unpacked file against `ARTIFACTS_MANIFEST.json`, and atomically activates `./assets` with automatic rollback on failure.
 
@@ -140,3 +138,7 @@ AnchorMol separates source-code licensing from frozen model parameters:
 - **Evidence classes.** (i) Development 5-fold scaffold-grouped CV (`n = 1,368`, `666` groups; AnchorMol `S_rank = 0.5233`); (ii) the 293-drug historical holdout structure test set, sealed after a single locked evaluation (`S_rank = 0.4755`, **not** a first-contact blind test); (iii) DrugCentral external validation (`n = 2,313` in `1,409` groups, AnchorMol `S_rank = 0.3298`; `2,311`-drug common-success sensitivity; external ADR `ΔAURC = +0.016263`); and (iv) descriptive `Retrospective Approval-Year Strata` (`≥2018` to `≥2023`, reported without significance claims).
 - **Applicability.** Five-channel outputs are **uncalibrated rankings** (`calibrated: false`) intended as research hypotheses rather than calibrated probabilities or clinical/causal verdicts. `q(c)` is an **exploratory** development-derived structural-support score (cluster/fold-excluded development tertiles, non-OOF), and ADR bands are non-monotonic (`Yellow 0.7073 > Green 0.5378 > Red 0.4550`), confirming that ADR outputs serve only as ranking signals against the known ADR vocabulary rather than clinical safety cutoffs. Labels outside the 2,203 frozen vocabulary columns are unavailable by construction.
 - **PubChem 881-bit dual encoding.** The external PUG REST `Fingerprint2D` payload is 111 bytes (222 hex characters), MSB-first within each byte, with bit 881 at `0x80` of the final byte and the low seven bits zero-padded. The model mapping is explicit: columns `0..879` follow the per-byte least-significant-bit order of the external payload (`column k -> external bit 8*(k//8) + 7 - (k%8)`), and column `880` carries external bit 881. Because historical payloads have final byte `0x00`, this mapping is bit-identical to the frozen little-endian decode on historical inputs while preserving bit 881. Explicit hex inputs, local cache entries, and saved PUG REST responses all use the same decoder; malformed payloads raise an error rather than being zero-filled.
+
+## Citation
+
+Citation details will be added upon publication.

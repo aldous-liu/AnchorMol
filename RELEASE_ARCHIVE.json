@@ -2,11 +2,11 @@
   "archive_name": "anchormol_v1.0_carry10_assets.tar.gz",
   "archive_sha256": "a75048d25d89ea9c3f0377f860d71af68c30b1a8eb0a000a8cc5589cbbadc75a",
   "archive_bytes": 568600249,
-  "sidecar_name": "anchormol_v1.0_carry10_assets.sha256",
+  "sidecar_name": "anchormol_v1.0_carry10_assets.sha256.txt",
   "sidecar_sha256": "c3f5c52072728dbfa9a3aa9f4409602cb9fd43c8d8d2898e4467558955610469",
   "manifest_sha256": "e18ddf6d60f015cac78f48dd857c5c0f2d484576022e9f9c44f4e1d86b6767c7",
   "manifest_bytes": 18930,
   "release_tag": "v1.0.0",
   "generated_utc": "2026-12-21T02:38:48Z",
-  "notes": "Authoritative GitHub Release external-archive metadata. Attach anchormol_v1.0_carry10_assets.tar.gz and anchormol_v1.0_carry10_assets.sha256 to GitHub Release v1.0.0. download_weights.py automatically resolves the GitHub Release URL from git remote origin (or --repo / ANCHORMOL_GITHUB_REPO) and verifies the archive against these trusted digests."
+  "notes": "Authoritative GitHub Release external-archive metadata. Attach anchormol_v1.0_carry10_assets.tar.gz and anchormol_v1.0_carry10_assets.sha256.txt to GitHub Release v1.0.0. download_weights.py automatically resolves the GitHub Release URL from git remote origin (or --repo / ANCHORMOL_GITHUB_REPO) and verifies the archive against these trusted digests."
 }
