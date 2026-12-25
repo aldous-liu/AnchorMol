@@ -114,7 +114,7 @@ LICENSE-WEIGHTS          Non-Commercial Academic Research Use Only (frozen weigh
 
 ## Reproducibility and data-governance safeguards
 
-- **Clean offline installation**: the distributed wheel installs offline into an isolated environment, and the demo runs end to end without network access or modifying input files.
+- **Clean offline installation**: a locally built wheel installs offline into an isolated environment, and the demo runs end to end without network access or modifying input files.
 - **Sealed-test sentinel**: if a `SEAL_MANIFEST.json` file is present, or any metadata file declares `single_run_consumed: true`, the CLI, Python API, and evaluation script exit **before** loading weights or creating an output directory. There is no override flag.
 - **Manifest and vocabulary verification**: `ARTIFACTS_MANIFEST.json` pins every bundled asset by version, source, byte count, and SHA-256, and documents the status of non-bundled items (`pending_external_release`, `public_downloadable`, `omitted_or_restricted`). Deleted, tampered, reordered, or missing-column assets fail verification before inference.
 - **Sealed holdout exclusion**: the five sealed files of the 293-drug historical holdout (`scores_test293.npz`, `results_293.json`, `score_meta.json`, `conformers.sdf`, `SEAL_MANIFEST.json`, `single_run_consumed=true`) and all per-drug sealed-test predictions and labels are excluded from this release; only offline-aggregated secondary metrics (`results/source/metrics_secondary_v2.json`, `results/table_carry10_main_results.csv`, `results/table_holdout_q_strata.csv`) and the read-path provenance summary are shipped.
